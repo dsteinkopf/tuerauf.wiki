@@ -14,3 +14,20 @@ Ziel ist es, dass ich Personen meines Vertrauens ermöglichen möchte, über die
   enthält Logik zum Registrieren der Benutzer-Apps. Reicht erfolgreich authentifizierte Aufrufe an den Arduino weiter.
 
 * **App**
+   wird mit Hilfe eines App-Links der Form tuerauf:///?https%3A%2F%2Fmeinedomain.top%2Ftuerauf%2F/APPSECRET konfiguriert. Damit wird eingestellt, dass der Webserver unter https://meinedomain.top/tuerauf/ zugreift, welcher durch das APPSECRET geschützt ist.
+
+## Verwendung der App
+
+Folgende Schritte sind nötig, um die App zu verwenden:
+* App installieren
+* Konfig-Link im Handy anklicken (s.o.)
+* App beim Server registrieren: (vgl. https://github.com/dsteinkopf/tuerauf/blob/public/php/register_user.php)
+  + Klick auf Zahnrad; Name
+  + gewünschte PIN eingeben
+  + "Speichern" klicken: App ruft BASEURL/register_user.php?appsecret=APPSECRET&installationid=ii1&name=nn1&pin=1111 auf.
+* Server-Admin muss Benutzer freischalten (ggf. vorher mündliche Rücksprache):
+  + Admin zeigt User an: BASEURL/register_user.php?appsecret=APPSECRET&showusers=ADMINSECRET
+  + Admin aktiviert neue User:
+    BASEURL/register_user.php?appsecret=APPSECRET&showusers=ADMINSECRET&activateallnew=ADMINSECRET
+  + Admin schickt PINs an arduino, indem er auf dem dort erzeugten Link klickt, der den Arduino direkt anspricht und ihm die PINs übermittelt.
+* Benutzer begibt sich in die Nähe der im Server gespeicherten Koordinaten und ruft die App auf.
