@@ -43,3 +43,7 @@ Folgende Schritte sind nötig, um die App zu verwenden:
   + Admin aktiviert dort neue User
   + Admin schickt PINs an arduino, indem er die vorher passwordPin (im Arduino-Sketch im config.h festgelegt) eingibt.
 * Benutzer begibt sich in die Nähe der im Server gespeicherten Koordinaten, ruft die App auf und gibt seine PIN ein.
+
+* Haftungsausschluss
+
+Diese App, jeglicher Code und Informationen dienen lediglich zu Informations- und Weiterbildungszwecken. Sie sind nicht für den Produktivbetrieb gedacht. Der Anbieter der App stellt sie, so wie sie sind, zur Verfügung - ohne jeglichen Support oder Haftung für etwaige direkte oder indirekte Schäden.
